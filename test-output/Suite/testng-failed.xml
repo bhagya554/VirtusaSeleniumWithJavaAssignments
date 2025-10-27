@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="Failed suite [Suite]" guice-stage="DEVELOPMENT">
+  <test thread-count="5" name="Assignment 4(failed)">
+    <classes>
+      <class name="assignmentTestcases.Assignment4">
+        <methods>
+          <include name="setUp"/>
+          <include name="tearDown"/>
+          <include name="guru99"/>
+        </methods>
+      </class> <!-- assignmentTestcases.Assignment4 -->
+    </classes>
+  </test> <!-- Assignment 4(failed) -->
+</suite> <!-- Failed suite [Suite] -->

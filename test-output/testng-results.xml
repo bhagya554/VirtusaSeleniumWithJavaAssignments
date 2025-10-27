@@ -1,0 +1,101 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="5" passed="5" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2025-10-27T23:45:20 IST" name="Suite" finished-at="2025-10-27T23:46:36 IST" duration-ms="75262">
+    <groups>
+    </groups>
+    <test started-at="2025-10-27T23:45:20 IST" name="Assignment 1" finished-at="2025-10-27T23:45:31 IST" duration-ms="11074">
+      <class name="assignmentTestcases.Assignment1">
+        <test-method is-config="true" signature="setUp()[pri:0, instance:assignmentTestcases.Assignment1@37b70343]" started-at="2025-10-27T23:45:20 IST" name="setUp" finished-at="2025-10-27T23:45:23 IST" duration-ms="2623" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="amazonTest()[pri:0, instance:assignmentTestcases.Assignment1@37b70343]" started-at="2025-10-27T23:45:23 IST" name="amazonTest" finished-at="2025-10-27T23:45:31 IST" duration-ms="8091" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- amazonTest -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:assignmentTestcases.Assignment1@37b70343]" started-at="2025-10-27T23:45:31 IST" name="tearDown" finished-at="2025-10-27T23:45:31 IST" duration-ms="295" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- assignmentTestcases.Assignment1 -->
+    </test> <!-- Assignment 1 -->
+    <test started-at="2025-10-27T23:45:31 IST" name="Assignment 2" finished-at="2025-10-27T23:45:38 IST" duration-ms="6082">
+      <class name="assignmentTestcases.Assignment2">
+        <test-method is-config="true" signature="setUp()[pri:0, instance:assignmentTestcases.Assignment2@4721d212]" started-at="2025-10-27T23:45:31 IST" name="setUp" finished-at="2025-10-27T23:45:33 IST" duration-ms="1307" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="orangeHRMTest(java.lang.String,java.lang.String)[pri:0, instance:assignmentTestcases.Assignment2@4721d212]" started-at="2025-10-27T23:45:33 IST" name="orangeHRMTest" data-provider="login" finished-at="2025-10-27T23:45:37 IST" duration-ms="3744" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[student]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[Password123]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- orangeHRMTest -->
+        <test-method signature="orangeHRMTest(java.lang.String,java.lang.String)[pri:0, instance:assignmentTestcases.Assignment2@4721d212]" started-at="2025-10-27T23:45:37 IST" name="orangeHRMTest" data-provider="login" finished-at="2025-10-27T23:45:37 IST" duration-ms="640" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[hello]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[hello123]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- orangeHRMTest -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:assignmentTestcases.Assignment2@4721d212]" started-at="2025-10-27T23:45:37 IST" name="tearDown" finished-at="2025-10-27T23:45:38 IST" duration-ms="300" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- assignmentTestcases.Assignment2 -->
+    </test> <!-- Assignment 2 -->
+    <test started-at="2025-10-27T23:45:38 IST" name="Assignment 3" finished-at="2025-10-27T23:45:41 IST" duration-ms="3605">
+      <class name="assignmentTestcases.Assignment3">
+        <test-method is-config="true" signature="setUp()[pri:0, instance:assignmentTestcases.Assignment3@636e8cc]" started-at="2025-10-27T23:45:38 IST" name="setUp" finished-at="2025-10-27T23:45:39 IST" duration-ms="1393" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="guru99()[pri:0, instance:assignmentTestcases.Assignment3@636e8cc]" started-at="2025-10-27T23:45:39 IST" name="guru99" finished-at="2025-10-27T23:45:41 IST" duration-ms="1935" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- guru99 -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:assignmentTestcases.Assignment3@636e8cc]" started-at="2025-10-27T23:45:41 IST" name="tearDown" finished-at="2025-10-27T23:45:41 IST" duration-ms="267" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- assignmentTestcases.Assignment3 -->
+    </test> <!-- Assignment 3 -->
+    <test started-at="2025-10-27T23:45:41 IST" name="Assignment 4" finished-at="2025-10-27T23:46:36 IST" duration-ms="54443">
+      <class name="assignmentTestcases.Assignment4">
+        <test-method is-config="true" signature="setUp()[pri:0, instance:assignmentTestcases.Assignment4@650eab8]" started-at="2025-10-27T23:45:41 IST" name="setUp" finished-at="2025-10-27T23:45:42 IST" duration-ms="1191" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="guru99()[pri:0, instance:assignmentTestcases.Assignment4@650eab8]" started-at="2025-10-27T23:45:42 IST" name="guru99" finished-at="2025-10-27T23:46:35 IST" duration-ms="52914" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- guru99 -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:assignmentTestcases.Assignment4@650eab8]" started-at="2025-10-27T23:46:35 IST" name="tearDown" finished-at="2025-10-27T23:46:36 IST" duration-ms="334" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- assignmentTestcases.Assignment4 -->
+    </test> <!-- Assignment 4 -->
+  </suite> <!-- Suite -->
+</testng-results>
